@@ -1,0 +1,14 @@
+[
+  {
+    "task": "Parse an AWS S3 object key to extract the bucket name and object path from an S3 URI in the format 's3://bucket-name/path/to/object'",
+    "format": "regex"
+  },
+  {
+    "task": "Create a JSON CloudFormation template snippet that defines an AWS Lambda function resource with basic properties including function name, runtime, and handler",
+    "format": "json"
+  },
+  {
+    "task": "Write a Python function that takes an AWS IAM policy document (as a dict) and returns a list of all the actions (Action field) granted in the policy",
+    "format": "python"
+  }
+]
