@@ -1,14 +1,50 @@
 [
   {
-    "task": "Parse an AWS S3 object key to extract the bucket name and object path from an S3 URI in the format 's3://bucket-name/path/to/object'",
-    "format": "regex"
+    "prompt_inputs": {
+      "height": "178 cm",
+      "weight": "68 kg",
+      "goal": "Prepare a 1-day meal plan for marathon training with a 20km long run scheduled for 10am",
+      "restrictions": "Vegetarian, no nuts"
+    },
+    "solution_criteria": [
+      "Meal plan includes 4-5 meals/snacks distributed throughout the day",
+      "High carbohydrate content (60-65% of total calories) appropriate for endurance athlete",
+      "Pre-workout meal 2-3 hours before 10am run and post-workout recovery meal within 30-60 minutes after",
+      "All foods align with vegetarian diet and exclude nuts"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with an endurance athlete (marathon runner) requiring high carbohydrate intake and specific timing around long training sessions"
   },
   {
-    "task": "Create a JSON CloudFormation template snippet that defines an AWS Lambda function resource with basic properties including function name, runtime, and handler",
-    "format": "json"
+    "prompt_inputs": {
+      "height": "180 cm",
+      "weight": "85 kg",
+      "goal": "Muscle recovery and strength performance for weightlifting",
+      "restrictions": "None"
+    },
+    "solution_criteria": [
+      "Meal plan covers all 3 meals plus snacks for a full day",
+      "Protein is distributed across meals (minimum 30g per meal) totaling 150-170g daily",
+      "Caloric density supports muscle recovery with 2800-3000 total calories",
+      "Meals are practical and compact (no extensive preparation required)"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a strength/power athlete (weightlifter) needing high protein distribution and caloric density for muscle recovery and performance"
   },
   {
-    "task": "Write a Python function that takes an AWS IAM policy document (as a dict) and returns a list of all the actions (Action field) granted in the policy",
-    "format": "python"
+    "prompt_inputs": {
+      "height": "180 cm",
+      "weight": "78 kg",
+      "goal": "Optimize energy and recovery for a competitive soccer match with minimal GI distress during play",
+      "restrictions": "Lactose intolerant, no nuts"
+    },
+    "solution_criteria": [
+      "Meal plan covers all three meals with appropriate timing before match (lunch 4-5 hours pre-match, light snack 1-2 hours pre-match)",
+      "Macronutrient distribution balances carbohydrates (55-60%), protein (1.2-1.6g/kg), and fats (20-25%) for interval-based activity",
+      "All foods are easily digestible with minimal fiber/fat to prevent GI issues during competition",
+      "Plan respects lactose intolerance and nut allergy restrictions"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a sport-specific athlete (soccer player) requiring balanced macronutrients with energy management for interval-based activity and minimal digestive issues during competition"
   }
 ]
